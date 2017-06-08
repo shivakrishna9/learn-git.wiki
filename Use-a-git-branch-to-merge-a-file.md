@@ -13,7 +13,7 @@ $ git status
 $ git add new-file
 
 
-$ git commit new-file -m 'making a change in a branch' 
+$ git commit -m 'making a change in a branch' 
 
 
 $ cd ~/repos/mygitrepo/
